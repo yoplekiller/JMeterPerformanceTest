@@ -65,3 +65,9 @@ JMeterPerformanceTest/
 - TMDB API v3
 - CSV Data Set Config (데이터 주입)
 - Response Assertion / Duration Assertion
+
+## 최근 정리 (2026-12-09)
+
+- 테스트 계획 파일에 **TMDB API 키가 그대로 적혀 있던 것을 지우고**, 실행할 때 환경변수(`TMDB_API_KEY`)로 넣도록 바꿨습니다.
+- `run_test.bat`과 테스트 계획 파일에 제 PC 경로(`C:\Users\...`)가 박혀 있어서 다른 PC에서는 안 돌아갔습니다. 파일 위치 기준 경로로 바꿨습니다.
+- 확인: 가짜 키로 실행해서 요청 90건이 모두 나가고(키가 가짜라 응답은 401), CSV 데이터도 정상으로 읽히는 것을 확인했습니다.
