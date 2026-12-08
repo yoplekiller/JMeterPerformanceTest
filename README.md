@@ -50,9 +50,13 @@ JMeterPerformanceTest/
 
 ## 실행 방법
 
-```bash
-# run_test.bat 더블클릭 또는 터미널에서 실행
-.\run_test.bat
+```bat
+:: 1) TMDB에서 발급받은 API 키를 환경변수로 넣기 (파일에는 적지 않음)
+set TMDB_API_KEY=발급받은키
+:: 2) JMeter가 PATH에 없으면 설치 폴더도 알려주기
+set JMETER_HOME=C:\설치폴더\JMeter
+:: 3) 실행
+run_test.bat
 ```
 
 실행 시 자동으로:
